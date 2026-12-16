@@ -5,7 +5,7 @@
 Transformo dados operacionais bagunçados em informação útil para decisão.
 Comecei automatizando processos reais de varejo com Python (leitura de notas fiscais eletrônicas, cálculo de custo unitário com impostos, validação de códigos de barras) e hoje foco em **análise de dados, modelagem e dashboards**.
 
-- 🔎 Procurando vaga de **Analista de Dados / BI (júnior)** — presencial/híbrido em Campinas e região ou remoto
+- 🔎 Procurando vaga de **Analista de Dados / BI** — presencial/híbrido em Campinas e região ou remoto
 <!-- - 📫 [LinkedIn](https://www.linkedin.com/in/SEU-USUARIO)  descomentar e trocar pelo link real -->
 
 ---
