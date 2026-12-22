@@ -239,6 +239,18 @@ def glyph(tipo, c, cor, x, y):
         return (f'<circle cx="{x+36}" cy="{y+24}" r="16" fill="none" stroke="{a}" stroke-width="2"/>'
                 f'<path d="M{x+36} {y+2}v10M{x+36} {y+36}v10M{x+14} {y+24}h10M{x+48} {y+24}h10" stroke="{a}" stroke-width="2" stroke-linecap="round"/>'
                 f'<circle cx="{x+36}" cy="{y+24}" r="2.5" fill="{a}"/>')
+    if tipo == "radar":     # varredura do AutoNews
+        cx, cy = x + 48, y + 24
+        s = "".join(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{a}" stroke-width="1.4" opacity="{op}"/>'
+                    for r, op in ((22, .9), (14, .45), (6, .3)))
+        s += f'<path d="M{cx-22} {cy}h44M{cx} {cy-22}v44" stroke="{a}" stroke-width="1" opacity=".3"/>'
+        s += (f'<g style="transform-origin:{cx}px {cy}px;animation:varre 3s linear infinite">'
+              f'<path d="M{cx} {cy}L{cx} {cy-22}A22 22 0 0 0 {cx-15.6} {cy-15.6}z" fill="{a}" opacity=".3"/>'
+              f'<line x1="{cx}" y1="{cy}" x2="{cx}" y2="{cy-22}" stroke="{a}" stroke-width="2" stroke-linecap="round"/></g>')
+        for bx, by, d in ((10, -9, 0.4), (-12, 8, 1.6), (6, 13, 1.1)):
+            s += f'<circle cx="{cx+bx}" cy="{cy+by}" r="2.6" fill="{a}" style="animation:pisca 3s {d}s infinite"/>'
+        return ('<style>@keyframes varre{to{transform:rotate(360deg)}}@keyframes pisca{0%,100%{opacity:.25}8%{opacity:1}}'
+                '@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>' + s)
     return ""
 
 
@@ -256,9 +268,9 @@ PROJETOS = [
     ("card-cs2", "ANÁLISE · ESPORTS", "Análise de demos de CS2",
      ["Métricas por jogador, comparação com o lobby,", "histórico, gráficos e metas de treino."],
      "Python · Pandas · Matplotlib", "blue", "linha"),
-    ("card-db", "BANCO DE DADOS", "E-commerce em MySQL",
-     ["Modelo relacional com 10 tabelas e", "consultas analíticas de vendas."],
-     "MySQL · SQL", "teal", "tabelas"),
+    ("card-autonews", "PIPELINE · IA", "AutoNews",
+     ["Coleta notícias, resume e traduz com IA local", "e publica dois sites que se atualizam sozinhos."],
+     "Python · NewsAPI · Ollama · Cron", "teal", "radar"),
     ("card-xbox", "DASHBOARD", "Dashboard de vendas",
      ["Painel interativo com tabelas dinâmicas", "e segmentações."],
      "Excel", "green", "rosca"),
