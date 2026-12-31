@@ -35,8 +35,7 @@ Transformo dados operacionais bagunçados em informação útil para decisão. C
 
 <br>
 
-<sub>**Formação:** bootcamps DIO — *Klabin: Excel e Power BI Dashboards*, *Power BI Analyst*, *Inteligência Artificial*.</sub>
-<!-- acrescente aqui faculdade/curso técnico, se tiver -->
+<sub>**Formação:** Ciência de Dados, Wyden (cursando, 3º semestre) · bootcamps DIO: *Klabin: Excel e Power BI Dashboards*, *Power BI Analyst*, *Inteligência Artificial*.</sub>
 
 <br>
 
