@@ -43,7 +43,7 @@ CONSULTA = [
 RESULTADO = [("nome", "Gabriel Mendes de Campos", 0),
              ("cargo", "Analista de Dados", 250),
              ("foco", "Python · SQL · Power BI", 420),
-             ("cidade", "Campinas – SP", 630)]
+             ("cidade", "Mogi Guaçu – SP", 630)]
 
 
 def cabecalho(t):
@@ -136,7 +136,7 @@ def cabecalho(t):
              f'<text x="54" y="{H-19}" class="s" font-size="14" fill="{c["txt"]}">Disponível para vagas de '
              f'<tspan font-weight="700">Dados / BI</tspan>'
              f'<tspan fill="{c["mut"]}"> · Campinas e região ou remoto</tspan></text></g>')
-    salvar("header", t, svg(W, H, "".join(p), "Gabriel Mendes de Campos — Analista de Dados · Python, SQL, Power BI · Campinas, SP"))
+    salvar("header", t, svg(W, H, "".join(p), "Gabriel Mendes de Campos — Analista de Dados · Python, SQL, Power BI · Mogi Guaçu, SP"))
 
 
 # ---------------------------------------------------------------- faixa de stack
