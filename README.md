@@ -1,5 +1,5 @@
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"><img src="./assets/header-light.svg" alt="Gabriel Mendes de Campos — Analista de Dados. Python, SQL e Power BI. Campinas, SP. Disponível para vagas de Dados/BI." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"><img src="./assets/header-light.svg" alt="Gabriel Mendes de Campos — Analista de Dados. Python, SQL e Power BI. Mogi Guaçu, SP. Disponível para vagas de Dados/BI." width="100%"></picture>
 
 <a href="https://www.linkedin.com/in/gabrielmendesdc"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg"><img src="./assets/btn-linkedin-light.svg" alt="LinkedIn"></picture></a>
 
